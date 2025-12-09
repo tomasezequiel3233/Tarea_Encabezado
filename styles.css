@@ -1,0 +1,22 @@
+body {
+  background-color: blue;
+}
+
+.flex-container {
+  border: 1px solid black;
+  background: #ccc;
+  padding: 15px;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+
+.caja {
+  border: 1px solid black;
+  background-color: white;
+  color: chocolate;
+  width: 220px;
+  height: 120px;
+  margin: 5px;
+}

@@ -1,0 +1,47 @@
+/* Flexbox:
+    un padre acomoda a sus hijos 
+    cuando el padre es una flexbox los hijos directos son flex-item
+    cuando un elemento es flex se habilitan las propiedades flexibles
+    */
+
+/* normalizacion */ /* hacerlo siempre */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.padre {
+  /* (vh) "viewport heigt" hace referencia a la altura de la pantalla */
+  /* 100vh = 100% del alto del viewport */
+  /* 1vh = 1% de la pantalla */
+
+  /*  width: 213vh; /* ancho de la pantalla */
+  background-color: mediumblue;
+  display: flex; /* hacemos que el padre dea una flexbox */
+  flex-direction: row; /* los hijos se acomodan en fila (row) o en columna (column) */
+  gap: 230px; /* espacio entre los hijos */
+  justify-content: center; /* (justify content) acomoda a los hijos en el eje principal (eje x horizontal) */
+  /* left= izquierda, right= derecha y center para centrar los hijos */
+  /* space-evely= espaciar entre cada hijo y bordes le mismo valor */
+  /* space between= (el mas importante) divie el espacio sobrante entre cada hijo */
+}
+
+.hijo {
+  width: 450px;
+  height: 400px;
+  border-radius: 10px;
+  background-color: coral;
+}
+
+.hijo-1 {
+  background-color: blueviolet;
+}
+
+.hijo-2 {
+  background-color: chocolate;
+}
+
+.hijo-3 {
+  background-color: aquamarine;
+}
